@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenneth Madondo</title>
+    <meta name="description" content="IT and software engineer at your service">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://kit.fontawesome.com/989ba93bfa.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titan+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="animation.css"> -->
+</head>
+<body>
+    <div id="loading-overlay">
+        <div>Loading...</div>
+      </div>
+    <!-- header section -->
+    <header >
+        <nav>
+            <div class="logo">
+                Kenneth Madondo
+            </div>
+            <div class="links">
+                <ul class="nav-links">
+                    <li id="link"><a href="#">Home</a></li>
+                    <li id="link"><a href="#about">About</a></li>
+                    <li id="link"><a href="#stack">Tech Stack</a></li>
+                    <li id="link"><a href="#contact">Contact</a></li>
+                </ul>
+                <i class="close fa-solid fa-close"></i>
+            </div>
+            
+            <div class="nav-btn">
+                <a class="nav-cta" href="./Kenneth_Madondo_CV.pdf" download><img src="./images/download-bracket-svgrepo-com.svg" alt="">resume</a>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Hi, I'm <span>Kenneth</span></h1>
+                <p>Full-Stack Software Engineer</p>
+                <p>I write code, squash bugs, I hate coffee</p>
+                <p>Yes, I can also fix your printer</p>
+                <div class="cta-socials">
+                    <div class="hero-cta">
+                        <a href="./Kenneth_Madondo_CV.pdf" download><img src="./images/download-bracket-svgrepo-com.svg" alt="">resume</a>
+                    </div>
+                    <div class="hero-icons">
+                        <div class="hero-icon">
+                            <a href="https://github.com/Kenny-987"><img src="./images/github.svg" alt=""></a>
+                        </div>
+
+                        <div class="hero-icon">
+                            <a href="https://www.linkedin.com/in/kenneth-madondo/"><img src="./images/linkedin-svgrepo-com.svg" alt="" ></a>
+                        </div>
+
+                        <div class="hero-icon">
+                            <a href="https://wa.me/+263789644097"><img src="./images/whatsapp.svg" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./images/image.png" alt="">
+                <img src="./images/image1.png" alt="">
+            </div>
+        </div>
+    </header>
+    <!-- header section -->
+
+
+
+    <!-- all about section -->
+     <section class="about" id="about">
+        <h1 style="text-align: center;">The Human Behind the Code</h1>
+        <p style="text-align: center;">That's me by the way</p>
+        <div class="about-flex">
+            <div class="about-text">
+                <h3>My name is Kenneth Madondo</h3>
+                <p>I build webapps, mobile apps, shopify ecommerce and wordpress sites.</p>
+                <br>
+                <p>I recently completed my diploma in IT, but I chose to speciliaze in software development, which is why I can write code and fix printers all without a drop of coffee</p>
+                <br>
+                <p>As a full-stack engineer, I enjoy working across the stack, from shaping user experiences to making sure the logic underneath holds up. I care about maintainable code, practical decisions, and building things that don’t fight back.</p>
+
+                    
+            </div>
+            <div class="about-image">
+                <img src="./images/computer2.png" alt="">
+            </div>
+        </div>
+     </section>
+    <!-- all about section -->
+
+     <!-- portfolio -->
+      <section class="portfolio" id="portfolio">
+        <h1>Projects</h1>
+
+        <!-- project details modal -->
+
+
+            <div class="modal-overlay" id="modalOverlay">
+                <div class="modal">
+                    <div class="close-btn-container">
+
+                        <button class="close-btn" id="closeModal">&times;</button>
+                    </div>
+                    
+                    <div class="slider-container">
+                        <div class="slide-counter" id="counter">1 / 5</div>
+                        
+                        <div class="slider-wrapper" id="sliderWrapper">
+                            <div class="slide">
+                                <img class="slide-img" src="" alt="image">
+                            </div>
+                        </div>
+        
+                        <button class="modal-nav-btn prev-btn" id="prevBtn">&#10094;</button>
+                        <button class="modal-nav-btn next-btn" id="nextBtn">&#10095;</button>
+        
+                        <div class="dots-container" id="dotsContainer"></div>
+                    </div>
+                    <div class="project-details">
+     
+                    </div>
+                </div>
+            </div>
+
+        <!-- project details modal -->
+        <div class="projects-grid">
+            <div class="project" id="varsitysteps">
+                <div class="project-image">
+                    <img src="./images/varsitysteps/main.png" alt="">
+                </div>
+                <div class="project-intro">
+                    <h3>VarsitySteps</h3>
+                    <p>VarsitySteps is an online tutoring marketplace developed for Zimbabwean students and tutors.</p>
+                </div>
+                <div class="project-ctas">
+                    <div class="project-cta">
+                        <button class="modal-btn">view details</button>
+                    </div>
+                    <a class="modal-link" href="https://github.com/Kenny-987/varsitysteps">github link</a>
+                </div>
+            </div>
+
+            <div class="project" id="clutchi">
+                <div class="project-image">
+                    <img src="./images/clutchi/main.png" alt="">
+                </div>
+                <div class="project-intro">
+                    <h3>Clutchi Landing Page</h3>
+                    <p>This a landing page for Clutchi, a management saas for driving schools</p>
+                </div>
+                <div class="project-ctas">
+                    <div class="project-cta">
+                        <button class="modal-btn">view details</button>
+                    </div>
+                    <a class="modal-link" href="https://kenny-987.github.io/Clutchi_landing_page/">view live page</a>
+                </div>
+            </div>
+
+            <div class="project" id="onsport">
+                <div class="project-image">
+                    <img src="./images/onsport/onsport.png" alt="">
+                </div>
+                <div class="project-intro">
+                    <h3>OnSport Magazine</h3>
+                    <p>A sports news website with all the latest local and international sports news</p>
+                </div>
+                <div class="project-ctas">
+                    <div class="project-cta">
+                        <button class="modal-btn">view details</button>
+                    </div>
+                    <a class="modal-link" href="https://onsportmagazine.co.zw/">view live page</a>
+                </div>
+                
+            </div>
+
+            <div class="project" id="virtual">
+                <div class="project-image">
+                    <img src="./images/virtualcampus/main.png" alt="">
+                </div>
+                <div class="project-intro">
+                    <h3>Virtual Campus</h3>
+                    <p>Virtual Campus is a college or school webapp that allows visitiors to vitually expolore the campus via interactive 360 images on key campus points, accessed via the map.</p>
+                </div>
+                <div class="project-ctas">
+                    <div class="project-cta">
+                        <button class="modal-btn">view details</button>
+                    </div>
+                    <a class="modal-link" href="https://github.com/Kenny-987/Virtual-Campus">github link</a>
+                </div>
+                
+            </div>
+
+            
+            <div class="project" id="stonehouse">
+                <div class="project-image">
+                    <img src="./images/stonehouse/stonehouse.png" alt="">
+                </div>
+                <div class="project-intro">
+                    <h3>The Stone House</h3>
+                    <p>This is an ecommerce online clothing shop built using Shopify.</p>
+                </div>
+                <div class="project-ctas">
+                    <div class="project-cta">
+                        <button class="modal-btn">view details</button>
+                    </div>
+                    <a class="modal-link" href="https://thestonehouseapparel.myshopify.com/">view live page</a>
+                </div>
+                
+            </div>
+        </div>
+        </div>
+
+        
+    </section>
+     <!-- portfolio -->
+
+    <!-- Tech stack -->
+
+    <section class="tech-stack" id="stack">
+        <h1>My tech stack</h1>
+        <div class="stacklist">
+            <div class="stack-item">
+                <img src="./images/stack/javascript-svgrepo-com.svg" alt="">
+                <p>Javascript</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/reactjs-fill-svgrepo-com.svg" alt="">
+                <p>Reactjs</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/nextjs-svgrepo-com.svg" alt="">
+                <p>Nextjs</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/node-js-svgrepo-com.svg" alt="">
+                <p>Nodejs</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/dbs-postgresql-svgrepo-com.svg" alt="">
+                <p>PostgreSQL</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/aws-svgrepo-com.svg" alt="">
+                <p>AWS</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/rest-api-svgrepo-com.svg" alt="">
+                <p>Rest APIs</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/shopify-svgrepo-com.svg" alt="">
+                <p>Shopify</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/github.svg" alt="">
+                <p>Github</p>
+            </div>
+            <div class="stack-item">
+                <img src="./images/stack/wordpress-139-svgrepo-com.svg" alt="">
+                <p>Wordpress</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech stack -->
+
+    
+
+    <!-- footer section -->
+    <footer>
+        <div class="footer-container" id="contact">
+            <div class="footer-content">
+                <div class="contact-section">
+                    <h1>Get In Touch</h1>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+263789644078">+263 789 644 078</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:kennethmadondo01@gmail.com">kennethmadondo01@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-github"></i>
+                        <a href="https://github.com/Kenny-987">Github</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/in/kenneth-madondo/">LinkedIn</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Kenneth Madondo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- footer section -->
+                                
+
+    <script src="./app.js"></script>
+</body>
+</html>
